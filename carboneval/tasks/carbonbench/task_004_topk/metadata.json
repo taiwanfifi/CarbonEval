@@ -1,0 +1,1 @@
+{"task_id":"topk_004","name":"Top-K Selection (full sort vs partial)","dimensions":["D1_data_structure"],"difficulty":"easy","timeout_seconds":10.0,"compile_flags":"-O2 -std=c++17 -march=native","precision":"exact","estimated_speedup":"2x-5x"}

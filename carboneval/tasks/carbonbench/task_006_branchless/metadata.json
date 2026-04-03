@@ -1,0 +1,1 @@
+{"task_id":"branchless_006","name":"Branchless Conditional Sum","dimensions":["D6_compiler","D10_profiling"],"difficulty":"medium","timeout_seconds":10,"compile_flags":"-O2 -std=c++17 -march=native","precision":"exact","estimated_speedup":"1.5x-3x"}

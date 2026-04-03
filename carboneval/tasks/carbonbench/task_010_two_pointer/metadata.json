@@ -1,0 +1,1 @@
+{"task_id":"two_pointer_010","name":"Pair Count (O(n²) to O(n))","dimensions":["D1_data_structure"],"difficulty":"hard","timeout_seconds":30,"compile_flags":"-O2 -std=c++17 -march=native","precision":"exact","estimated_speedup":"50x-500x"}

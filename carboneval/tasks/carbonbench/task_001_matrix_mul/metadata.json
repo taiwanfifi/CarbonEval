@@ -1,0 +1,11 @@
+{
+    "task_id": "matrix_mult_001",
+    "name": "Matrix Multiplication (cache optimization)",
+    "dimensions": ["D1_data_structure", "D4_memory", "D10_profiling"],
+    "difficulty": "medium",
+    "timeout_seconds": 30.0,
+    "compile_flags": "-O2 -std=c++17 -march=native",
+    "precision": "1e-4",
+    "num_test_cases": 3,
+    "benchmark_min_time_ms": 100
+}

@@ -1,0 +1,1 @@
+{"task_id":"list_to_vec_008","name":"Linked List to Vector (cache locality)","dimensions":["D1_data_structure","D10_profiling"],"difficulty":"easy","timeout_seconds":10,"compile_flags":"-O2 -std=c++17 -march=native","precision":"exact","estimated_speedup":"2x-5x"}

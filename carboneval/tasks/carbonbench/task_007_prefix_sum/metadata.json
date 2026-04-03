@@ -1,0 +1,1 @@
+{"task_id":"prefix_sum_007","name":"Range Sum with Prefix Sums","dimensions":["D1_data_structure"],"difficulty":"medium","timeout_seconds":30,"compile_flags":"-O2 -std=c++17 -march=native","precision":"exact","estimated_speedup":"10x-100x"}

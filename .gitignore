@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.env
+experiments/
+*.o
+*.out
+# Large data files (download separately)
+carboneval/tasks/pie_cleaned/test.jsonl
+carboneval/tasks/pie_cleaned/test_cases/

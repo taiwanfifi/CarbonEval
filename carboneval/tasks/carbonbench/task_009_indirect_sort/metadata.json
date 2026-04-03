@@ -1,0 +1,1 @@
+{"task_id":"indirect_sort_009","name":"Indirect Sort (large struct)","dimensions":["D1_data_structure","D4_memory"],"difficulty":"medium","timeout_seconds":10,"compile_flags":"-O2 -std=c++17 -march=native","precision":"1e-4","estimated_speedup":"2x-5x"}

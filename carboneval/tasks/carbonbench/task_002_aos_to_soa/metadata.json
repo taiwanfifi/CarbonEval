@@ -1,0 +1,11 @@
+{
+    "task_id": "aos_to_soa_002",
+    "name": "Particle Update AoS to SoA (cache optimization)",
+    "dimensions": ["D1_data_structure", "D4_memory", "D10_profiling"],
+    "difficulty": "medium",
+    "timeout_seconds": 30.0,
+    "compile_flags": "-O2 -std=c++17 -march=native",
+    "precision": "1e-3",
+    "expected_optimization": "Split struct into separate arrays for x,y,z,vx,vy,vz. Only 48 bytes per particle touched instead of 128.",
+    "estimated_speedup": "2x-5x"
+}
